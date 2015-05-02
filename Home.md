@@ -6,11 +6,7 @@
 
 Not quite feeling it? Maybe [[Richard Dreyfus can help|https://youtu.be/SswMzUWOiJg?t=5s]]. Still not in the groove? Let's check in with [[1997 Steve Jobs|https://www.youtube.com/watch?v=9GMQhOm-Dqo]], right after his return to Apple. This video is about 15 minutes long. Think different and you will see how what he has to say is lot more applicable to our mission than you may expect. 
 
-## Super Vague Overview
-
-All of our sites live on a dedicated server cluster we lovingly call Gleise. Like it's predecessor Farnsworth lives on usmblogs.com, Gleise lives on a number of domains but primarily on i9e.co and it's subdomains. 
-
-### Core Goals of Project Gliese
+### Core Goals
 * Migrate only what is needed.
 * Destroy the weak, burn the unwanted.
 * Document meticulously.
